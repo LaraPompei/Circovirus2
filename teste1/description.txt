@@ -1,0 +1,2 @@
+This test was used to try to fit the curve to the new points, 
+next test we will try to do so without using the chain trick, only hill equation.
